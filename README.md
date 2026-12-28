@@ -1,5 +1,7 @@
 # Secure Law Firm Network
 
+![Secure law firm network topology](secure-law-firm-network/diagrams/NETWORK%20TOPOLGY%20DESIGN%20.png)
+
 A Cisco Packet Tracer learning lab for a small law-firm network. Its central design goal is to place reception/guest devices, lawyers and the case-file server in separate VLANs. This is a simulation, not a deployed firm network or a production security assessment.
 
 ## Project goals
